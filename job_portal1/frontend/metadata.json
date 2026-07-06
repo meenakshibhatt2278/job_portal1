@@ -1,0 +1,6 @@
+{
+  "name": "JobMatch AI",
+  "description": "Beat the ATS with AI-powered job matching. Optimize your resume, discover perfect role matches, and automate applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
